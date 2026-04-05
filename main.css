@@ -1,0 +1,74 @@
+*{
+    font-family: Arial,sans-serif;
+    padding: 0%;
+    margin: 0%;
+    box-sizing: border-box;
+}
+header{
+    display: flex;
+    background-color: aliceblue;
+    width: 100%;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 200px;
+
+}
+.projectcards{
+    background-color: aliceblue;
+    margin: 20px;
+    width: 10em;
+    min-height: 14em;
+}
+.project-info{
+    display: flex;
+    flex-direction: column;
+}
+.w3{
+    padding: 100px;
+}
+.intro{
+    width: 100%;
+    min-height: 100vh;
+    background-image: url(Image20260307170130.png);
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+}
+.projects .content{
+    margin-top: 30px;
+    
+}
+.projects-image{
+    width: 100%;
+}
+
+section{
+    justify-content: center;
+}
+nav a{
+    margin-left: 10px;
+    margin-right: 10px;
+    font-weight: 500;
+    color: darkblue;
+    text-decoration:none ;
+}
+.nav a:hover{
+    color: orange;
+}
+.Ahmed{
+    font-size: larger;
+}
+h2{
+    font-size: x-large;
+}
+.content{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    
+}
